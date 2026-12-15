@@ -12,6 +12,7 @@
                 "-pdf",
                 "-interaction=nonstopmode",
                 "-synctex=1",
+                "-auxdir=build",
                 "-outdir=output",
                 "%DOCFILE%"
             ]
@@ -29,10 +30,10 @@
     "latex-workshop.latex.autoBuild.run": "onFileChange",
     "latex-workshop.latex.clean.command": "latexmk",
     "latex-workshop.latex.clean.args": [
-        "-cd", "-c", "-outdir=output", "%DOCFILE%"
+        "-cd", "-c", "-auxdir=build", "-outdir=output", "%DOCFILE%"
     ],
     "latex-workshop.latex.magic.args": [
-        "-pdf", "-interaction=nonstopmode", "-synctex=1", "-outdir=output"
+        "-pdf", "-interaction=nonstopmode", "-synctex=1", "-auxdir=build", "-outdir=output"
     ],
     "explorer.confirmDragAndDrop": false,
     "git.autofetch": true,

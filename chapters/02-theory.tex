@@ -1,22 +1,38 @@
 \chapter{Theory}
-\section{Superconductivity Fundamentals}
 Most electrical conductors follow a clear temperature trend: as temperature decreases, \ac{DC} resistance decreases. This behavior stems from the mechanisms of conduction in metals, where two primary scattering processes limit conductivity. The first is electron-phonon scattering: as electrons move through the metal lattice, they collide with thermally vibrating ions, and this scattering reduces conductivity. The second is scattering from lattice imperfections. Because a real metal never has a completely crystalline lattice—always containing defects such as impurities, vacancies, or dislocations—these imperfections provide an additional source of scattering that limits conductivity. \cite{AshcroftSolidState}
+
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=\textwidth]{figures/chapter-02/Superconducting Elements Periodic Table.png}
+  \includegraphics[width=\textwidth]{figures/02-theory/Superconducting Elements Periodic Table.png}
   \caption{
     The periodic table of elements with superconducting properties indicated. Adapted from \cite{AshcroftSolidState}.
   }
   \label{fig:superconducting-elements}
 \end{figure}
 
-Examining the temperature dependence of each mechanism shows that phonon scattering depends on temperature, since lattice vibrations intensify as temperature rises. Defect scattering, by contrast, is largely temperature-independent because static structural imperfections do not change substantially with temperature. Accordingly, one might expect a metal's conductivity to increase as temperature falls, leveling off once phonon scattering becomes negligible and conduction is limited solely by lattice imperfections. In reality, however, many metals deviate from this expectation: their electrical resistivity drops abruptly to zero below a characteristic transition temperature, known as the \ac{Tc}. This phenomenon, called superconductivity is present in a variety of elements as shown in Figure \ref{fig:superconducting-elements}. 
+Examining the temperature dependence of each mechanism shows that phonon scattering depends on temperature, since lattice vibrations intensify as temperature rises. Defect scattering, by contrast, is largely temperature-independent because static structural imperfections do not change substantially with temperature. Accordingly, one might expect a metal's conductivity to increase as temperature falls, leveling off once phonon scattering becomes negligible and conduction is limited solely by lattice imperfections. In reality, however, many metals deviate from this expectation: their electrical resistivity drops abruptly to zero below a characteristic transition temperature, known as the \ac{Tc}. This phenomenon, called superconductivity is present in a variety of elements as shown in Figure \ref{fig:superconducting-elements}. There is an extensive amount of literature on the phenomenology of superconductivity, and a comprehensive review is beyond the scope of this thesis. The most relevant aspects of superconductivity for this work is the fact that certain materials exhibit a transition to a superconducting state. This transition is characterized by a sudden drop in electrical resistivity to zero at a certain point. That transition point is defined by the critical current density \ac{Jc} which is a function of temperature and magnetic field. Plotting this function in a three-dimensional space give a surface that separates the superconducting state from the normal conducting state. The critical current density is a material property and can be determined experimentally. The combination of those is known as the critical surface and can be described as a function $J(T,H)$. A symbolic representation of the critical surface is shown in \autoref{fig:jc-b-t-surface}. \cite{AshcroftSolidState}. 
 
-\subsection{Basic Phenomenology}
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.8\textwidth]{figures/02-theory/Jc_B_T_surface.pdf}
+  \caption{
+    The critical surface of a superconductor. The surface separates the superconducting state from the normal conducting state. The critical current density is a function of temperature and magnetic field.
+  }
+  \label{fig:jc-b-t-surface}
+\end{figure}
+
+If the surface is crossed, the material will transition from the superconducting state to the normal conducting state which means that we see a sudden increase in the electric field inside of the material. This transition follows a certain characteristic, the so called E-J curve. The E-J curve describes the relationship between the electric field and the current density in a superconductor. In the superconducting state, the electric field is zero, and the current density can increase without any resistance. However, once the critical current density is exceeded, the material transitions to the normal conducting state, and the electric field rises sharply. 
 
 
-\subsection{Type-II Superconductors}
-\subsection{Critical Surface}
+% Superconductivity is a phenomenon that occurs in a variety of materials. For this work, the focus is on \ac{Nb-Ti} superconductors. Details on the material selection will be provided in the methods section \ref{sec:material_selection}. In general, \ac{Nb-Ti} is a type II superconductor which for many years has been the most widely used superconducting material for applications in magnets, including MRI machines and particle accelerators. Reasons for this include the relatively high critical temperature of \ac{Nb-Ti} (9.2 K) and its high critical magnetic field (15 T). In addition to that, \ac{Nb-Ti} is a ductile material that can be drawn into wires very reliably, which makes it favorable for the production of superconducting magnets. \cite{woodMagneticVentureStory2001}.
+
+% The alloy shows superconducting properties over a wide range of compositions. The optimum was found to be around 53~wt\% Nb and 47~wt\% Ti but the superconducting properties are not very sensitive to the exact composition. \cite{woodMagneticVentureStory2001}
+
+
+
+
+
+
 
 \subsection{\textit{Thin Film Superconductors?}}
 

@@ -4,8 +4,9 @@ This directory contains plotting code and the shared Matplotlib style for the
 thesis. Generated figures belong in the matching folder under [`../figures/`](../figures/):
 
 ```text
-plotting/scripts/01-introduction/   -> figures/introduction/
-plotting/scripts/02-chapter-name/   -> figures/chapter-02/
+plotting/scripts/01-introduction/   -> figures/01-introduction/
+plotting/scripts/02-theory/         -> figures/02-theory/
+plotting/scripts/03-simulation/     -> figures/03-simulation/
 plotting/scripts/appendix-a/        -> figures/appendix-a/
 ```
 
@@ -20,8 +21,8 @@ Use the style file at the start of every plotting script:
 from pathlib import Path
 import matplotlib.pyplot as plt
 
-ROOT = Path(__file__).resolve().parents[2]
-FIGURES = ROOT / "figures" / "introduction"
+ROOT = Path(__file__).resolve().parents[3]
+FIGURES = ROOT / "figures" / "01-introduction"
 
 plt.style.use(ROOT / "plotting" / "styles" / "thesis.mplstyle")
 
