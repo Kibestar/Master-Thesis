@@ -5,6 +5,8 @@ $pdf_mode = 1;
 # $pdflatex = 'lualatex --synctex=1 --interaction=nonstopmode --halt-on-error --file-line-error %O %S';
 $bibtex_use = 1;
 $biber = 'biber --isbn-normalise %O %S';
+$out_dir = 'output';
+$aux_dir = 'build';
 
 # don't create these formats:
 $dvi_mode = 0;

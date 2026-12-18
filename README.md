@@ -33,7 +33,8 @@ latexmk report.tex
 The existing [`latexmkrc`](latexmkrc) keeps the project compatible with both
 LuaLaTeX and pdfLaTeX, and configures Biber for the bibliography. The TU Delft
 class is provided locally through `-texmf/`, so the project does not depend on
-a globally installed copy of that class.
+a globally installed copy of that class. PDFs are written to `output/`;
+auxiliary build files are kept in the ignored `build/` directory.
 
 Before submitting, replace the template metadata in
 [`frontmatter/cover.tex`](frontmatter/cover.tex) and
@@ -71,7 +72,7 @@ is:
 ```latex
 \begin{figure}[htbp]
   \centering
-  \includegraphics[width=.8\textwidth]{figures/chapter-02/example.pdf}
+  \includegraphics[width=.8\textwidth]{figures/02-theory/example.pdf}
   \caption{An informative figure caption.}
   \label{fig:example}
 \end{figure}

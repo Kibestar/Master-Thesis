@@ -3,17 +3,25 @@
 *.bbl
 *.bcf
 *.blg
+*.loc
+*.soc
 *.fdb_latexmk
 *.fls
 *.log
 *.out
 *.run.xml
+*.synctex
 *.synctex.gz
 *.toc
 *.lof
 *.lot
+*.xdv
+*-SAVE-ERROR
 
 # Local/editor files
+/build/
+/output/
+/report.pdf
 .DS_Store
 .idea/
 __pycache__/
